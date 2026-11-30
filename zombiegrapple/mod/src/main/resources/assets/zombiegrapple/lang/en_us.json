@@ -1,0 +1,19 @@
+{
+  "zombiegrapple.grab.title": "GRABBED",
+  "zombiegrapple.grab.percent": "%s%%",
+  "zombiegrapple.grab.keyboard": "Tap repeatedly",
+  "zombiegrapple.grab.mouse": "Shake mouse",
+  "zombiegrapple.grab.start": "You got grabbed! Rapidly tap your movement keys while shaking the mouse to fill the bar!",
+  "zombiegrapple.grab.success": "You broke free!",
+  "zombiegrapple.grab.success.charged": "You broke free! Counter charged: +%s damage on your next hit.",
+  "zombiegrapple.grab.fail": "It pinned you down...",
+  "zombiegrapple.grab.escaped": "Your captor is gone. You are free.",
+
+  "zombiegrapple.counter.hit": "Counter hit! +%s extra damage.",
+
+  "subtitles.zombiegrapple.grab_start": "Grabbed",
+  "subtitles.zombiegrapple.grab_press": "Struggling",
+  "subtitles.zombiegrapple.grab_success": "Broke free",
+  "subtitles.zombiegrapple.grab_fail": "Pinned down",
+  "subtitles.zombiegrapple.slowmo": "Time slows"
+}

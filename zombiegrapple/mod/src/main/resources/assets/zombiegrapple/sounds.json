@@ -1,0 +1,32 @@
+{
+  "grab_start": {
+    "subtitle": "subtitles.zombiegrapple.grab_start",
+    "sounds": [
+      { "type": "event", "name": "minecraft:entity.zombie.attack_wooden_door" }
+    ]
+  },
+  "grab_press": {
+    "subtitle": "subtitles.zombiegrapple.grab_press",
+    "sounds": [
+      { "type": "event", "name": "minecraft:ui.button.click" }
+    ]
+  },
+  "grab_success": {
+    "subtitle": "subtitles.zombiegrapple.grab_success",
+    "sounds": [
+      { "type": "event", "name": "minecraft:entity.experience_orb.pickup" }
+    ]
+  },
+  "grab_fail": {
+    "subtitle": "subtitles.zombiegrapple.grab_fail",
+    "sounds": [
+      { "type": "event", "name": "minecraft:block.anvil.land" }
+    ]
+  },
+  "slowmo": {
+    "subtitle": "subtitles.zombiegrapple.slowmo",
+    "sounds": [
+      { "type": "event", "name": "minecraft:entity.warden.heartbeat" }
+    ]
+  }
+}

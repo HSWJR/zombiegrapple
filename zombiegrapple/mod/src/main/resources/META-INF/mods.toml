@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="AutoMods"
+description='''Zombies can grab players when they attack. Tap your movement keys while shaking the mouse to fill the escape meter. The meter drains faster as you get closer to escaping, and letting it empty can apply a penalty.
+
+Escaping briefly freezes the attacker and charges your next melee hit. Adjust the difficulty, eligible mobs, cooldowns, and visual effects in config/zombiegrapple-common.toml.'''
+[[dependencies.${mod_id}]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.${mod_id}]]
+modId="minecraft"
+mandatory=true
+versionRange="[${minecraft_version}]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.${mod_id}]]
+modId="playeranimator"
+mandatory=false
+versionRange="[1.0.2-rc1+1.20,)"
+ordering="AFTER"
+side="CLIENT"

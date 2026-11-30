@@ -1,0 +1,19 @@
+{
+  "zombiegrapple.grab.title": "被抓住了",
+  "zombiegrapple.grab.percent": "%s%%",
+  "zombiegrapple.grab.keyboard": "连按移动键",
+  "zombiegrapple.grab.mouse": "同时晃动鼠标",
+  "zombiegrapple.grab.start": "你被抓住了！快速连按移动键，同时晃动鼠标，把进度条顶满！",
+  "zombiegrapple.grab.success": "你挣脱了！",
+  "zombiegrapple.grab.success.charged": "你挣脱了！反击蓄力：下一击多打 %s 点",
+  "zombiegrapple.grab.fail": "被它压到底了…",
+  "zombiegrapple.grab.escaped": "抓住你的怪物被解决了，你挣脱了",
+
+  "zombiegrapple.counter.hit": "反击命中！这一下多打了 %s 点",
+
+  "subtitles.zombiegrapple.grab_start": "被怪物抓住",
+  "subtitles.zombiegrapple.grab_press": "挣扎按键",
+  "subtitles.zombiegrapple.grab_success": "挣脱",
+  "subtitles.zombiegrapple.grab_fail": "被压制",
+  "subtitles.zombiegrapple.slowmo": "时间凝滞"
+}
